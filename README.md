@@ -45,7 +45,7 @@
 ![](https://github-stats-extended.vercel.app/api/top-langs/?username=VglntzrX-MKII&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-![]([https://github-profile-trophy.vercel.app/?username=VglntzrX-MKII&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4](https://trophygithubreadmelang.cybee.dpdns.org/?username=VglntzrX-MKII&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4))
+![](https://trophygithubreadmelang.cybee.dpdns.org/?username=VglntzrX-MKII&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-card.vercel.app/api?username=VglntzrX-MKII&limit=5&theme=dark&combine_all_yearly_contributions=true)
