@@ -39,16 +39,16 @@
 
 
 ###
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=VglntzrX-MKII&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=VglntzrX-MKII&theme=midnight-purple&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=VglntzrX-MKII&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+# # 📊 GitHub Stats:
+![](https://github-stats-extended.vercel.app/api?username=VglntzrX-MKII&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=VglntzrX-MKII&theme=midnight-purple&hide_border=false)<br/>
+![](https://github-stats-extended.vercel.app/api/top-langs/?username=VglntzrX-MKII&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=VglntzrX-MKII&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+![]([https://github-profile-trophy.vercel.app/?username=VglntzrX-MKII&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4](https://trophygithubreadmelang.cybee.dpdns.org/?username=VglntzrX-MKII&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4))
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=VglntzrX-MKII&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![](https://github-contributor-card.vercel.app/api?username=VglntzrX-MKII&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VglntzrX-MKII/VglntzrX-MKII/output/pacman-contribution-graph-dark.svg">
